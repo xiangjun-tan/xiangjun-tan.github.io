@@ -2,7 +2,7 @@
 
 <div class="publications">
 {% assign publication_groups = site.data.publications.main | group_by: "category" %}
-<p class="publications-intro">Browse {{ site.data.publications.main.size }} publications by research area. Select a category to expand it. View the full list on <a href="https://inspirehep.net/authors/2966544" target="_blank" rel="noopener noreferrer">INSPIRE</a>.</p>
+<p class="publications-intro">Browse {{ site.data.publications.main.size }} publications by research area. Select a category to expand it. <a href="https://inspirehep.net/authors/2966544" target="_blank" rel="noopener noreferrer">INSPIRE profile</a></p>
 
 {% for group in publication_groups %}
 <details class="publication-group">
@@ -28,6 +28,8 @@
   <div class="col-sm-9 publication-content">
       {% if link.pdf %}
       <div class="title"><a href="{{ link.pdf }}" target="_blank" rel="noopener noreferrer">{{ link.title }}</a></div>
+      {% elsif link.doi %}
+      <div class="title"><a href="https://doi.org/{{ link.doi }}" target="_blank" rel="noopener noreferrer">{{ link.title }}</a></div>
       {% else %}
       <div class="title">{{ link.title }}</div>
       {% endif %}
@@ -51,7 +53,7 @@
       <a href="{{ link.code }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Code</a>
       {% endif %}
       {% if link.page %}
-      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">Project Page</a>
+      <a href="{{ link.page }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">{{ link.page_label | default: "Project Page" }}</a>
       {% endif %}
       {% if link.bibtex %}
       <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" rel="noopener noreferrer">BibTeX</a>

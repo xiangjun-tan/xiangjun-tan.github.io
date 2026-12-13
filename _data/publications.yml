@@ -108,3 +108,19 @@ main:
     arxiv: "2407.15808"
     pdf: https://arxiv.org/pdf/2407.15808
     image: ./assets/img/thermal.png
+
+  - title: "Thermoelectric semiconductor database: DFT-based discovery and experimental validation"
+    category: Thermoelectric Materials
+    authors: Yujie Xia, Mingran Kong, Pu Miao, <strong>Xiangjun Tan</strong>, Shaoqiu Lyu, Muzhi Wang, Tiejun Zhu, Chenguang Fu, Tiantian Zhang
+    venue: Physical Review B
+    volume: "113"
+    pages: "205203"
+    year: 2026
+    status: Published
+    conference_short: PRB
+    doi: 10.1103/rvcd-66cb
+    page: https://materiae-te.github.io/
+    page_label: Materiae-TE
+    image: ./assets/img/Materiae-TE.png
+    image_alt: Peak thermoelectric figure of merit (ZT) at 300 K versus band gap for 446 materials in the Materiae-TE database
+    image_contain: true
