@@ -4,7 +4,7 @@ layout: homepage
 
 ## About Me
 
-Xiangjun Tan is a **PhD student in Physics at University College London**, supervised by Prof. Sougato Bose. His research focuses on **quantum information and quantum computing (QIQC)**, with applications in **high-energy physics (HEP)** and **condensed matter physics (CMP)**.
+Xiangjun Tan is a **PhD candidate in Physics at University College London**, supervised by Prof. Sougato Bose. His research focuses on **quantum information and quantum computing (QIQC)**, with applications in **high-energy physics (HEP)** and **condensed matter physics (CMP)**.
 
 Before joining UCL, he completed a Physics Honours degree at the University of New South Wales under the supervision of Prof. Susan Coppersmith. His honours project, *Physics Beyond the Standard Model Enhanced through Quantum Information*, received $105,000 in IBM Quantum credits in 2024. He was also a research assistant in the condensed matter theory group of Prof. Tiantian Zhang at the Institute of Theoretical Physics, Chinese Academy of Sciences (2023–2024).
 
@@ -20,8 +20,9 @@ Beyond research, he founded and served as president of the Research Seminar Asso
 {% include_relative _includes/services.md %}
 
 ## News and Awards
+- **[Nov. 2026]** I passed my MPhil-to-PhD upgrade in Physics at University College London.
 - **[Mar. 2026]** Our work on dynamical sweet spots in Ge hole spin qubits was published in *Applied Physics Letters*.
-- **[Nov. 2025]** I started my PhD in Physics at University College London.
+- **[Nov. 2025]** I started my doctoral research in Physics at University College London.
 - **[Nov. 2024]** I completed my Honours thesis, [Physics Beyond the Standard Model Enhanced through Quantum Information](assets/files/Thesis_Xiangjun.pdf).
 - **[May. 2024]** IBM Quantum awarded $105,000 in credits to our project on the Analysis of Dark Matter Experiments Enhanced through Quantum Information.
 - **[May. 2024]** I completed my bachelor's degree and graduated with distinction.
